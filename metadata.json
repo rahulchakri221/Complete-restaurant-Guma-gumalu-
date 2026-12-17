@@ -1,0 +1,6 @@
+{
+  "name": "Guma Gumalu A/C Family Restaurant",
+  "description": "Authentic Andhra & Rayalaseema family dining on SH 57, Chinthaputhayapalli, Badvel — famous for Sunday Special Chittimuthyalu Chicken & Mutton Dum Biryani, Chicken Lollipop Biryani, and Chicken 555.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

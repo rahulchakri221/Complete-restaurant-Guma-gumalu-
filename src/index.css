@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", "Noto Sans Telugu", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF6EE;
+    color: #1D1512;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes heroDollyZoomIn {
+  0% {
+    transform: scale(1.02) translate3d(0%, 0%, 0);
+  }
+  100% {
+    transform: scale(1.12) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+@keyframes heroDollyPanRight {
+  0% {
+    transform: scale(1.1) translate3d(-2%, 0.5%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(1.5%, -1%, 0);
+  }
+}
+
+@keyframes heroDollyPanLeft {
+  0% {
+    transform: scale(1.04) translate3d(1.5%, 0%, 0);
+  }
+  100% {
+    transform: scale(1.13) translate3d(-1.5%, -1.5%, 0);
+  }
+}
+
+@keyframes heroDollyPullOut {
+  0% {
+    transform: scale(1.13) translate3d(0%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(1%, 0.5%, 0);
+  }
+}
+
+.hero-motion-0 {
+  animation: heroDollyZoomIn 9s cubic-bezier(0.25, 0.1, 0.25, 1) infinite alternate;
+}
+
+.hero-motion-1 {
+  animation: heroDollyPanRight 9s cubic-bezier(0.25, 0.1, 0.25, 1) infinite alternate;
+}
+
+.hero-motion-2 {
+  animation: heroDollyPanLeft 9s cubic-bezier(0.25, 0.1, 0.25, 1) infinite alternate;
+}
+
+.hero-motion-3 {
+  animation: heroDollyPullOut 9s cubic-bezier(0.25, 0.1, 0.25, 1) infinite alternate;
+}
+
+.hero-motion-paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
